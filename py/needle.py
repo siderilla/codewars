@@ -27,3 +27,6 @@ print(find_needle(haystack))
 
 #ANALISI: qui prende in considerazione la possibilità che "needle" manchi dalla lista
 #usa .index("elemento") direttamente nel return - nessun ciclo for qui
+
+
+# ARGOMENTI: liste, for, range, len, return, f-string, in, .index, tuple

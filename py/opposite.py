@@ -42,3 +42,6 @@ def opposite(number):
 # """ permette di inserire stringhe multilinea
 # .find() → ricerca una sottostringa e restituisce il suo indice oppure -1 
 # dunque siccome non trova ¯\_(ツ)_/¯ nella stringa multilinea, il risultato è -1 che poi moltiplica * il numero dato LOL geniale
+
+
+# ARGOMENTI: funzioni, numeri, operatore -, stringhe multilinea, .find
